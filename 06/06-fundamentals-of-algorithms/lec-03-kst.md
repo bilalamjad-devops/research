@@ -35,5 +35,7 @@ Yeh **CS502 Short Lecture - 03** (**Analysis of Algorithm by KST Learning**, lin
 
 <img width="789" height="643" alt="image" src="https://github.com/user-attachments/assets/628ad19a-be7c-44db-b011-8f0b6d17b075" />
 
+<img width="788" height="642" alt="image" src="https://github.com/user-attachments/assets/6069f9d3-8038-49ae-b5e1-08f8ef04ed95" />
+
 
 1-dec-2026
