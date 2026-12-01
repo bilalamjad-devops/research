@@ -13,6 +13,9 @@ Yeh **CS502 Short Lecture - 02** (**Analysis of Algorithm by KST Learning**, lin
 
 * **Concept:** Farz karein aap aisi car chahte hain jiski **speed** ($x$) zyada ho aur **cheapest price** ($y$) behtar/kam ho [[04:59](https://www.youtube.com/watch?v=vVe_kUc9EsU&t=299), [05:27](https://www.youtube.com/watch?v=vVe_kUc9EsU&t=327), [07:20](https://www.youtube.com/watch?v=vVe_kUc9EsU&t=440)].
 * **Dominance Condition:** Point $p = (p.x, p.y)$ tab $q = (q.x, q.y)$ par dominate karta hai jab $p.x \le q.x$ aur $p.y \le q.y$ ho [[08:23](https://www.youtube.com/watch?v=vVe_kUc9EsU&t=503), [08:38](https://www.youtube.com/watch?v=vVe_kUc9EsU&t=518), [08:52](https://www.youtube.com/watch?v=vVe_kUc9EsU&t=532)].
+
+[Bilal: aik bar x, aik by y]
+
 * **Graph Purpose:** Graph sirf samajhne ke liye hai; paper mein draw karne ke bajaye **Brute-Force algorithm** likhne par zyada focus hota hai [[16:58](https://www.youtube.com/watch?v=vVe_kUc9EsU&t=1018), [17:06](https://www.youtube.com/watch?v=vVe_kUc9EsU&t=1026), [17:41](https://www.youtube.com/watch?v=vVe_kUc9EsU&t=1061)].
 
 ---
