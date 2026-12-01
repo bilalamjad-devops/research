@@ -53,6 +53,14 @@ Bas itna hi:
 **Maximal** = Jo kisi se kam na ho.
 **Maxima** = Aise sab winners ka group.
 
+
+### Brute-Force 2D Maxima Algorithm
+
+<img width="1600" height="900" alt="image" src="https://github.com/user-attachments/assets/53ff980a-5571-47b9-9941-fd153cb47ad7" />
+
+
+
+
 1-dec-2026
 
 
