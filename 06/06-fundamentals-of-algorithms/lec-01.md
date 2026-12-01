@@ -22,6 +22,18 @@
 * **Origin:** Al-Khowarizmi $\rightarrow$ 8th century $\rightarrow$ Kheva (Uzbekistan, 1873 Russian takeover) $\rightarrow$ Died ~840 C.E. $\rightarrow$ *Hisab al-Jabr wa'l-Muqabalah*.
 * **Concept:** $\text{Input} \xrightarrow{\text{Well-defined steps}} \text{Output}$.
 
+Haan, ab aap kaafi qareeb aur bilkul sahi direction mein hain! Bas ek chhota sa farq zehan mein rakhein:
+
+* **Macro:** Poore software project/system par kaam aur team coordination (bade level ka kaam).
+* **Micro:** Software ke **kisi aam tukre** ki bajaye **small critical sections** (chhote lekin bohot ahem/sensitive code hisse) ko sab se achhe tareeqay se handle karna.
+
+**Bilkul simple words mein:**
+
+* **Macro** = Poora software system & team management.
+* **Micro** = Software ke chhote lekin critical (sensitive) code parts ko best tareeqay se handle karna.
+
+Ab bilkul clear ho gaya?
+
 MAK Abbasi
 
 01-Dec-2026
