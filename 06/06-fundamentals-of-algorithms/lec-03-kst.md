@@ -37,5 +37,49 @@ Yeh **CS502 Short Lecture - 03** (**Analysis of Algorithm by KST Learning**, lin
 
 <img width="788" height="642" alt="image" src="https://github.com/user-attachments/assets/6069f9d3-8038-49ae-b5e1-08f8ef04ed95" />
 
+Yeh raha aap ke **CS502 Lecture 3** ka quick 5-question practice quiz (cases, running time analysis, aur series par):
+
+---
+
+### CS502 Lecture 3 Practice Quiz
+
+**1. Agar ek array mein 10 elements hain aur jo number aap dhoond rahi hain wo bilkul pehle index (index 0) par hi mil jaye, to yeh kaunsa case hoga?**
+
+* A) Worst case
+* B) Average case
+* C) Best case
+* D) Null case
+
+**2. Brute-Force 2D `MAXIMA` algorithm ka overall running time kya hota hai?**
+
+* A) $\Theta(n)$
+* B) $\Theta(\log n)$
+* C) $\Theta(n^2)$
+* D) $\Theta(n^3)$
+
+**3. Running time formula solve karte waqt agar expression $4n^2 + 2n$ bane, to final asymptotic complexity mein kaunsa hissa rakha jata hai?**
+
+* A) Sirf constant $4$
+* B) Sab se chhoti power $2n$
+* C) Sab se bari power $n^2$ (constants aur chhoti terms drop ho jati hain)
+* D) Dono ko jama kar ke $6n^3$
+
+**4. Arithmetic series ($1 + 2 + 3 + \dots + n$) ka running time kya hota hai?**
+
+* A) $\Theta(\log n)$
+* B) $\Theta(n)$
+* C) $\Theta(n^2)$
+* D) $\Theta(n^3)$
+
+**5. Harmonic series ($1 + \frac{1}{2} + \frac{1}{3} + \dots + \frac{1}{n}$) kis running time ke barabar hoti hai?**
+
+* A) $\Theta(\log n)$
+* B) $\Theta(n^2)$
+* C) $\Theta(n^3)$
+* D) $\Theta(1)$
+
+---
+
+Bas `1-C, 2-...` ki tarah apne answers bhej dein, main check kar deti hoon!
 
 1-dec-2026
