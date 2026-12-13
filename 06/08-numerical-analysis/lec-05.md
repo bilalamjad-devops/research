@@ -2,12 +2,16 @@
 
 <img width="1600" height="900" alt="image" src="https://github.com/user-attachments/assets/4e7518e9-f07b-4ae8-bfaf-5faca3562051" />
 
+<img width="1600" height="900" alt="image" src="https://github.com/user-attachments/assets/d7684bcd-6482-48b6-9d12-4a6ede3099b0" />
+
+
 **first step: separate x from equation**
 
 **second step: put interval 0 and 1**
 
 **third step: mid value by adding intervals**
 
+**fourth step: put mid value for sake of iteration**
  
 
 13-dec-2026
