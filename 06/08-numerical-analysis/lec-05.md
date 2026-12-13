@@ -32,6 +32,7 @@
 
 **fourth step: put mid point in equation and its derivative**
 
+<img width="1600" height="900" alt="image" src="https://github.com/user-attachments/assets/7dbf09fb-50ce-4b7b-b224-843c165799a5" />
 
 
 13-dec-2026
