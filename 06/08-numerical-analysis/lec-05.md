@@ -15,5 +15,8 @@
 
  <img width="1600" height="900" alt="image" src="https://github.com/user-attachments/assets/f3b21a57-f8fa-4ded-b847-a9c3e0f1aaae" />
 
+## Newton-Repson Method 
+
+<img width="1600" height="900" alt="image" src="https://github.com/user-attachments/assets/8c9c9e0f-d1dc-4310-9cec-35b1cfa22d14" />
 
 13-dec-2026
