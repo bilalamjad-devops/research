@@ -19,4 +19,16 @@
 
 <img width="1600" height="900" alt="image" src="https://github.com/user-attachments/assets/8c9c9e0f-d1dc-4310-9cec-35b1cfa22d14" />
 
+<img width="1600" height="900" alt="image" src="https://github.com/user-attachments/assets/f077944c-3e65-4b5b-bd5f-29c452cd890e" />
+
+**first step: find derivative**
+
+**second step: put 1,0 intervals**
+
+**third step: mid point** 
+
+**fourth step: put mid point in equation and its derivative**
+
+
+
 13-dec-2026
