@@ -21,6 +21,9 @@
 
 <img width="1600" height="900" alt="image" src="https://github.com/user-attachments/assets/f077944c-3e65-4b5b-bd5f-29c452cd890e" />
 
+<img width="1280" height="720" alt="maxresdefault (1)" src="https://github.com/user-attachments/assets/81a1474b-6cec-42f8-a4ec-bb8919658f5b" />
+
+
 **first step: find derivative**
 
 **second step: put 1,0 intervals**
