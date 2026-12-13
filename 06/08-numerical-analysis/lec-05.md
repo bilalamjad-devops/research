@@ -12,6 +12,8 @@
 **third step: mid value by adding intervals**
 
 **fourth step: put mid value for sake of iteration**
- 
+
+ <img width="1600" height="900" alt="image" src="https://github.com/user-attachments/assets/f3b21a57-f8fa-4ded-b847-a9c3e0f1aaae" />
+
 
 13-dec-2026
