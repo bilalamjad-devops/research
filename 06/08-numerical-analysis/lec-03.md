@@ -1,5 +1,6 @@
 <img width="1600" height="900" alt="image" src="https://github.com/user-attachments/assets/84dc909a-2a30-425a-959e-c1556a76597c" />
 
+<img width="1024" height="768" alt="m-ller-method-6-l" src="https://github.com/user-attachments/assets/ae9ddb48-22a5-46fb-ad27-b568b314f9eb" />
 
 ---
 
