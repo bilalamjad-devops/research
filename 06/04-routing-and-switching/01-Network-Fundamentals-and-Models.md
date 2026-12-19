@@ -2,6 +2,9 @@ Think of **Network Fundamentals & Models** as the "rules of the road" before you
 
 ---
 
+<img width="820" height="374" alt="images" src="https://github.com/user-attachments/assets/8a5a34aa-0446-4dee-8574-4b4c67ffc873" />
+
+
 ### 1. LAN, WAN, Internet & Client/Server vs. P2P
 
 * **Scope:**
@@ -30,6 +33,9 @@ Think of **Network Fundamentals & Models** as the "rules of the road" before you
 
 
 ---
+
+<img width="576" height="532" alt="images (1)" src="https://github.com/user-attachments/assets/0f42300b-1bd9-40e4-bbc2-29e48fec4730" />
+
 
 ### 3. Unicast, Multicast, and Broadcast
 
